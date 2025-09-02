@@ -1,0 +1,657 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+
+}
+
+
+
+.clr {
+    clear: both;
+}
+
+img {
+    width: 100%;
+
+}
+
+
+:root {
+    --color-default: #212529;
+    --primary-hue: 0;
+    --primary-saturation: 84%;
+    --primary-lightness: 44%;
+    --color-primary: hsl(var(--primary-hue) 0, var(--primary-saturation), var(--primary-lightness));
+    --color-secondary: #37373f;
+    --color-tertiary: #7f7f90;
+    --light-hue: 0;
+    --light-saturation: 0%;
+    --light-lightness: 100%;
+    --color-light: hsl(var(--light-hue), var(--light-saturation), var(--light-lightness));
+    --color-light-grey: #eee;
+    --font-default: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-primary: "Amatic SC", sans-serif;
+    --font-secondary: "Inter", sans-serif;
+    --animation-duration: 400ms;
+}
+
+/* nav bar========= */
+.nav {
+
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 4;
+}
+
+.nav .container {
+    width: 85%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+a:visited {
+    color: black;
+}
+
+.nav-logo {
+    position: relative;
+    left: 100px;
+}
+
+ul li:hover {
+    background-color: gold;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s;
+
+}
+
+.nav-links {
+    width: 40%;
+
+}
+
+.nav-links ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.nav-links ul li {
+    padding: 15px;
+    font-size: 24px;
+    transition-property: all;
+    transition-duration: 0.5s;
+
+}
+
+.nav-links ul li a {
+    color: black;
+}
+
+/* section1
+========================= */
+.home {
+    width: 100%;
+
+}
+
+.home .container1 {
+    width: 85%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: center;
+}
+
+.sct h1 {
+    font-family: "Amatic SC", sans-serif;
+}
+
+.sct {
+    width: 30%;
+    position: relative;
+    left: 150px;
+
+    padding: 30px;
+    font-size: 30px;
+    font-weight: 10px;
+    color: #37373f;
+}
+
+p {
+    font-size: medium;
+}
+
+.button1 {
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    color: #000;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    background-size: 200% 100%;
+    background-position-x: right;
+    transition: background-position-x 0.4s, background-size 0.4s, color 0.3s;
+}
+
+.button1:hover {
+
+    background-size: 100% 100%;
+    background-position-x: left;
+    color: #fff;
+}
+
+.button2 {
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    color: #000;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    background-size: 200% 100%;
+    background-position-x: right;
+    transition: background-position-x 0.4s, background-size 0.4s, color 0.3s;
+}
+
+.button2:hover {
+    background-size: 100% 100%;
+    background-position-x: left;
+    color: #fff;
+}
+
+.btn-group {
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
+.pict img {
+    width: 500px;
+    position: absolute;
+    left: 800px;
+    bottom: 10px;
+    transition-property: all;
+    transition: duration 0.5s;
+    box-shadow: 0px 0px 21px 0px #0003 inset;
+    transition: transform 0.4s ease;
+
+}
+
+.pict:hover {
+    margin-top: 5px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+    margin-right: 5px;
+}
+
+/* =============================== */
+/* section2 */
+.sec2 .con2 {
+    width: 100%;
+}
+
+.title1 {
+    text-align: center;
+}
+
+.title1 p {
+
+    font-size: 50px;
+}
+
+span {
+    color:
+        rgb(206, 18, 18);
+    font-family: "Amatic SC", sans-serif;
+}
+
+.title2 {
+    width: 100%;
+    margin-inline: auto;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.title2>div {
+    width: 30%;
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+    transition-property: all;
+    transition-duration: 0.8s;
+
+}
+
+.title2>div:hover {
+    width: 35%;
+}
+
+/* ===================================== */
+
+/* secetion2 */
+.section3 .cont3 {
+
+    width: 85%;
+    position: relative;
+    left: 100px;
+
+
+}
+
+
+.maintitle p {
+    text-align: center;
+    font-size: 50px;
+    font-family: "Amatic SC", sans-serif;
+}
+
+.maintitle h2 {
+    font-size: larger;
+    text-align: center;
+    color:
+        rgb(127, 127, 144);
+}
+
+.main-photo {
+    display: flex;
+    gap: 20px;
+    height: 100vh;
+    display: grid;
+    grid-template-areas:
+
+        "food1 food1 food1 food1 food3 food3 food3 food3 food5 food5 food5 food5 "
+        "food2 food2 food2 food2 food3 food3 food3 food3 food6 food6 food6 food6 "
+        "food2 food2 food2 food2 food4 food4 food4 food4 food7 food7 food7 food7 "
+    ;
+}
+
+
+
+.food1 {
+
+    background-image: url(../images/meal-1.jpg );
+    background-position: center center;
+    background-size: cover;
+    grid-area: food1;
+    position: relative;
+    overflow: hidden;
+}
+
+.food2 {
+    position: relative;
+    background-image: url(../images/meal-4.jpg);
+    background-position: center center;
+    background-size: cover;
+    grid-area: food2;
+        overflow: hidden;
+
+}
+
+.food3 {
+    position: relative;
+    background-image: url(../images/meal-2.jpg);
+    background-position: center center;
+    background-size: cover;
+    grid-area: food3;
+    overflow: hidden;
+
+}
+
+.food4 {
+    position: relative;
+    background-image: url("../images/meal-7.jpg");
+    background-position: center center;
+    background-size: cover;
+    grid-area: food4;
+        overflow: hidden;
+
+}
+
+.food5 {
+
+    background-image: url("../images/meal-3.jpg");
+    position: relative;
+    background-position: center center;
+    background-size: cover;
+    grid-area: food5;
+        overflow: hidden;
+
+}
+
+.food6 {
+    position: relative;
+    background-image: url("../images/meal-5.jpg");
+    background-position: center center;
+    background-size: cover;
+    grid-area: food6;
+        overflow: hidden;
+
+}
+
+.food7 {
+    position: relative;
+    background-image: url("../images/meal-6.jpg");
+    background-position: center center;
+    background-size: cover;
+    grid-area: food7;
+        overflow: hidden;
+
+}
+
+.inner-caption {
+
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    opacity: 0;
+    transition: opacity 1s, transform 1s;
+    overflow: hidden;
+}
+
+
+.food1:hover .inner-caption {
+    transform: rotate(360deg);
+    opacity: 1;
+    text-align: center;
+
+}
+
+.food1 img {
+    transition: transform 1s 1s;
+}
+
+.inner-caption h1,
+.inner-caption p {
+    margin: 10px 0px;
+    padding: 10px;
+    transform: translateX(110%);
+    transition: transform 1s ;
+    overflow: hidden;
+}
+
+.food1:hover .inner-caption h1,
+.food1:hover .inner-caption p {
+    transform: translateX(0);
+}
+
+
+
+
+
+
+.food2:hover .inner-caption {
+    transform: rotate(360deg);
+    opacity: 1;
+    text-align: center;
+
+}
+
+.food2 img {
+    transition: transform 1s 1s;
+}
+
+.inner-caption h1,
+.inner-caption p {
+    margin: 10px 0px;
+    padding: 10px;
+    transform: translateX(110%);
+    transition: transform 1s ;
+}
+
+.food2:hover .inner-caption h1,
+.food2:hover:hover .inner-caption p {
+    transform: translateX(0);
+}
+
+
+
+
+
+
+
+
+.food3:hover .inner-caption {
+    transform: rotate(360deg);
+    opacity: 1;
+    text-align: center;
+
+}
+
+.food3 img {
+    transition: transform 1s 1s;
+}
+
+.inner-caption h1,
+.inner-caption p {
+    margin: 10px 0px;
+    padding: 10px;
+    transform: translateX(110%);
+    transition: transform 1s ;
+}
+
+.food3:hover .inner-caption h1,
+.food3:hover:hover .inner-caption p {
+    transform: translateX(0);
+}
+
+
+
+
+
+.food4:hover .inner-caption {
+    transform: rotate(360deg);
+    opacity: 1;
+    text-align: center;
+
+}
+
+.food4 img {
+    transition: transform 1s 1s;
+}
+
+.inner-caption h1,
+.inner-caption p {
+    margin: 10px 0px;
+    padding: 10px;
+    transform: translateX(110%);
+    transition: transform 1s ;
+}
+
+.food4:hover .inner-caption h1,
+.food4:hover:hover .inner-caption p {
+    transform: translateX(0);
+}
+
+
+
+
+
+
+
+
+
+.food5:hover .inner-caption {
+    transform: rotate(360deg);
+    opacity: 1;
+    text-align: center;
+
+}
+
+.food5 img {
+    transition: transform 1s 1s;
+}
+
+.inner-caption h1,
+.inner-caption p {
+    margin: 10px 0px;
+    padding: 10px;
+    transform: translateX(110%);
+    transition: transform 1s ;
+}
+
+.food5:hover .inner-caption h1,
+.food5:hover:hover .inner-caption p {
+    transform: translateX(0);
+}
+
+
+
+
+.food6:hover .inner-caption {
+    transform: rotate(360deg);
+    opacity: 1;
+    text-align: center;
+
+}
+
+.food6 img {
+    transition: transform 1s 1s;
+}
+
+.inner-caption h1,
+.inner-caption p {
+    margin: 10px 0px;
+    padding: 10px;
+    transform: translateX(110%);
+    transition: transform 1s ;
+}
+
+.food6:hover .inner-caption h1,
+.food6:hover:hover .inner-caption p {
+    transform: translateX(0);
+}
+
+
+
+
+.food7:hover .inner-caption {
+    transform: rotate(360deg);
+    opacity: 1;
+    text-align: center;
+
+}
+
+.food7 img {
+    transition: transform 1s 1s;
+}
+
+.inner-caption h1,
+.inner-caption p {
+    margin: 10px 0px;
+    padding: 10px;
+    transform: translateX(110%);
+    transition: transform 1s ;
+}
+
+.food7:hover .inner-caption h1,
+.food7:hover:hover .inner-caption p {
+    transform: translateX(0);
+}
+
+
+
+
+
+
+
+/* LAST ONE */
+/* ===== Contact Section ===== */
+.contact {
+  padding: 60px 0;
+  background: #f9f9f9;
+  font-family: 'Poppins', sans-serif;
+  width: 85%;
+  margin: auto;
+}
+
+.contact .section-title h6 {
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  color: #888;
+  text-align: center;
+}
+
+.contact .section-title h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.contact .section-title span {
+  color: #e03a3c; 
+}
+
+
+.contact iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 8px;
+}
+
+
+.contact .info-box {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 24px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.contact .info-box i {
+  font-size: 32px;
+  color: #e03a3c;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.contact .info-box h5 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.contact .info-box p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 0;
+  line-height: 22px;
+}
+
+
+.contact .info-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+}
+
+
